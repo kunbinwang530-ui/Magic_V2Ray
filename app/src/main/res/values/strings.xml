@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Magic V2Ray</string>
+    <string name="app_name">透明代理</string>
     <string name="setup_checking_root">Checking root access…</string>
     <string name="setup_checking_module">Checking the Magic V2Ray module…</string>
     <string name="setup_installing">Installing the module to /data/adb/modules/magic_v2ray…</string>
