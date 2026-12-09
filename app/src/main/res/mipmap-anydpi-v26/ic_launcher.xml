@@ -3,5 +3,4 @@
     <background android:drawable="@drawable/ic_launcher_background" />
     <foreground android:drawable="@drawable/toumingdaili_icon" />
     <!-- Android 13+ themed icons -->
-    <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
 </adaptive-icon>
