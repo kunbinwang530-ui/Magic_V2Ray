@@ -1102,7 +1102,7 @@ const i18n = {
         cp_brightness: "亮度",
         lang_auto: "自动（跟随系统）",
         about_tagline: "面向已 root Android 的系统级代理，基于 Xray-core。",
-        about_intro: "Magic V2Ray 以 root 守护进程运行，在 Netfilter 层标记流量，因此所有应用（包括系统 UID 和热点客户端）都会经过代理，且不占用 Android 唯一的 VPN 通道。",
+        about_intro: "透明代理面向已获取 root 权限的 Android 设备，基于 Xray-core 提供系统级代理管理。",
         about_version: "模块版本",
         about_author_title: "作者",
         about_links_title: "链接与支持",
